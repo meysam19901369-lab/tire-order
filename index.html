@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>سفارش تایر | اسپرت تایر میثم</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      direction: rtl;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    h2 {
+      text-align: center;
+    }
+    input, button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      font-size: 16px;
+    }
+    button {
+      background: #0a7cff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>ثبت سفارش تایر</h2>
+
+  <input id="name" placeholder="نام و نام خانوادگی">
+  <input id="phone" placeholder="شماره موبایل">
+  <input id="size" placeholder="سایز تایر (مثلاً 205/55R16)">
+
+  <button onclick="submitOrder()">ثبت سفارش</button>
+
+  <script>
+    function submitOrder() {
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const size = document.getElementById('size').value;
+
+      if (!name || !phone || !size) {
+        alert('لطفاً همه فیلدها را پر کنید');
+        return;
+      }
+
+      alert('سفارش شما ثبت شد ✅\nبه زودی با شما تماس می‌گیریم');
+    }
+  </script>
+
+</body>
+</html>
